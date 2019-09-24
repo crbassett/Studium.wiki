@@ -1,2 +1,1 @@
-[[Markdown]]
-[[Roadmap]]
+Welcome to the Studium development wiki, hosted on GitHub. This wiki may well be the home of internal documents for development.
