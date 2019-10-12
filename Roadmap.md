@@ -11,7 +11,7 @@
 - Provide bibliographic citations of originals
 - Develop linking, citation, and cross-reference tools
 
-# 1.2 – The Reorganized Edition
+# 1.2 – The Organized Edition
 
 - Merge/link multi-part translations
 - Develop and implement a tagging and categorization system
